@@ -2,7 +2,7 @@
 
 A Flappy Bird-style browser game with two modes: play it yourself, or watch 50 birds with tiny neural networks teach themselves to play through evolution.
 
-**Play it here:** `https://YOUR-USERNAME.github.io/neuro-flap/` (replace with your link once GitHub Pages is on)
+**Play it here:** `https://nictron84.github.io/neuro-flap/` (replace with your link once GitHub Pages is on)
 
 Built with plain JavaScript and the HTML canvas. No libraries, no build step, and the neural network is written from scratch.
 
