@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neuro Flap — an AI that teaches itself to fly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Neuro Flap</h1>
+      <p>Play it yourself, then watch a neural network learn it from nothing.</p>
+    </header>
+
+    <div class="modes">
+      <button id="play-button" type="button">Play</button>
+      <button id="ai-button" type="button">Watch AI learn</button>
+    </div>
+
+    <canvas id="game" aria-label="Game area. Tap to flap."></canvas>
+
+    <dl class="stats">
+      <div><dt>Score</dt><dd id="stat-score">0</dd></div>
+      <div><dt>Best</dt><dd id="stat-best">0</dd></div>
+      <div><dt>Generation</dt><dd id="stat-generation">–</dd></div>
+      <div><dt>Alive</dt><dd id="stat-alive">–</dd></div>
+    </dl>
+
+    <label id="speed-row" class="speed">
+      <span>Training speed</span>
+      <input id="speed" type="range" min="1" max="20" value="3">
+      <span id="speed-label">3x</span>
+    </label>
+  </main>
+
+  <!-- Order matters: each file uses things defined in the ones above it. -->
+  <script src="game.js"></script>
+  <script src="brain.js"></script>
+  <script src="evolution.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

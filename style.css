@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #120f2b;
+  color: #f4f1ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  width: 100%;
+  max-width: 424px;
+  margin: 0 auto;
+  padding: 16px 12px 32px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+  color: #ffd23f;
+}
+
+header p {
+  margin: 4px 0 14px;
+  color: #b9b1dc;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 12px;
+  border: 2px solid #45306b;
+  border-radius: 10px;
+  background: transparent;
+  color: #f4f1ff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.active {
+  background: #ffd23f;
+  border-color: #ffd23f;
+  color: #1b1740;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 14px;
+  /* Stops the page scrolling or zooming when you tap quickly. */
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.stats div {
+  padding: 8px 4px;
+  border-radius: 10px;
+  background: #1b1740;
+  text-align: center;
+}
+
+.stats dt {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b9b1dc;
+}
+
+.stats dd {
+  margin: 2px 0 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.speed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #b9b1dc;
+}
+
+.speed input {
+  flex: 1;
+  accent-color: #3ddc97;
+}
+
+#speed-label {
+  min-width: 2.5em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
